@@ -72,16 +72,23 @@ Volvo Cars is a Swedish premium automotive OEM (headquartered in Gothenburg, own
 
 Everything profiled for Volvo Cars is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/volvo-cars/](https://apis.io/providers/volvo-cars/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (5)
 
 - [Volvo Cars Connected Vehicle API](https://apis.io/apis/volvo-cars/volvo-cars-connected-vehicle-api/) — Receive vehicle data and send commands to the vehicle. Vehicle data covers status, diagnostics, statistics, and metadata — including odometer, fuel amount,…
 - [Volvo Cars Energy API](https://apis.io/apis/volvo-cars/volvo-cars-energy-api/) — Access the most recent energy state of a BEV or PHEV — battery charge level, target battery charge level, charging connection status, charging system…
 - [Volvo Cars Location API](https://apis.io/apis/volvo-cars/volvo-cars-location-api/) — Retrieve detailed information on a vehicle's current location. Designed for interactive applications that need to know where a consenting driver's Volvo is…
 - [Volvo Cars Energy Device API](https://apis.io/apis/volvo-cars/volvo-cars-energy-device-api/) — API for managing wallboxes, charging sessions, and user ID tokens — the device-side counterpart to the vehicle-side Energy API. Enables integrations that…
+- [Volvo Cars API](https://apis.io/apis/volvo-cars/volvo-cars-api/) — Volvo Cars API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-12); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Volvo Cars API Rules](https://apis.io/rules/volvo-cars/volvo-cars-rules/)
 
 #### Security (1)
 
@@ -103,18 +110,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 29.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 30.5 |
+| Contract quality | 36.3 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 50.0 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 19.2** — agent-aware
+**Agent readiness 18.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -137,8 +144,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/volvo-cars/](https://apis.io/providers/volvo-cars/).
 
